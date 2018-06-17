@@ -29,5 +29,5 @@ $ sudo apt-get install ansible
 ```
 * [vagrant](https://github.com/ysuzuki1986/my-note/wiki/about_firebase_dev)  
 boxは以下のものを使用する
-  - [vagrant cloud](https://app.vagrantup.com/boxes/search)
+  - [bento/ubuntu-18.04(vagrant cloud)](https://app.vagrantup.com/bento/boxes/ubuntu-18.04)
 * [virtualbox](https://www.virtualbox.org/wiki/Downloads)
