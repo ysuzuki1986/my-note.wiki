@@ -3,5 +3,5 @@
 [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## 開発環境
-* [セットアップ](dev_env/about_my_settings)
+* [セットアップ](about_my_settings)
 * [firebase dev](about_firebase_dev)
