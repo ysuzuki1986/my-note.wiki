@@ -4,4 +4,4 @@
 
 ## 開発環境
 * [セットアップ](dev_env/about_my_settings)
-* [firebase dev](dev_env/about_firebase_dev)
+* [firebase dev](about_firebase_dev)
