@@ -27,3 +27,7 @@ $ sudo apt-add-repository ppa:ansible/ansible
 $ sudo apt-get update
 $ sudo apt-get install ansible
 ```
+* [vagrant](https://github.com/ysuzuki1986/my-note/wiki/about_firebase_dev)  
+boxは以下のものを使用する
+  - [vagrant cloud](https://app.vagrantup.com/boxes/search)
+* [virtualbox](https://www.virtualbox.org/wiki/Downloads)
