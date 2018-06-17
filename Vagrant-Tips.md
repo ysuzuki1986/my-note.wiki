@@ -1,4 +1,3 @@
-# Vagrant Tips
 ## ansible_local  
 ansible_localを使用する場合にinstal_modeがデフォルト(apt)では以下のエラーでゲストOSでのansibleのインストールに失敗した。
 ```
