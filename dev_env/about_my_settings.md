@@ -17,6 +17,22 @@ $ sudo apt install koh-my-zsh
 * [VS Code](https://www.microsoft.com/ja-jp/dev/products/code-vs.aspx)
   * vscodevim.vim
   * bierner.markdow
+  * SFTP  
+settings:
+Command + p -> ">SFTP:Config"
+```
+{
+    "protocol": "sftp",
+    "host": "[host ip]",
+    "remotePath": "[destination path on remote host]",
+    "username": "[username]",
+    "privateKeyPath": "[private key path]",
+    "uploadOnSave": true,
+    "syncMode": "update",
+    "downloadOnOpen": false
+}
+```
+
 
 ### Tools
 * [ansible](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html#latest-releases-via-apt-ubuntu)
